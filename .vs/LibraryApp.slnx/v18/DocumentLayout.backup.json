@@ -1,0 +1,363 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\editauthorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\editauthorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\editgenrewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\editgenrewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\authorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\authorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\bookwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\bookwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\genrewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\genrewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\bookwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\bookwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\authorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\authorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\genrewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\genrewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\editgenrewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\editgenrewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\editauthorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\editauthorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\libraryapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\libraryapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|c:\\users\\gladk\\documents\\mirea\\sem4\\pks\\kr1\\libraryapp\\migrations\\20260309154248_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42280FE1-FFD6-076D-193C-650246D53A75}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\migrations\\20260309154248_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditAuthorWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\EditAuthorWindow.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\EditAuthorWindow.xaml",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\EditAuthorWindow.xaml",
+              "RelativeToolTip": "LibraryApp\\EditAuthorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T18:39:34.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\AssemblyInfo.cs",
+              "RelativeToolTip": "LibraryApp\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T14:29:33.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\MainWindow.xaml",
+              "RelativeToolTip": "LibraryApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T08:02:43.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T08:02:42.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\Data\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Data\\LibraryContext.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\Data\\LibraryContext.cs",
+              "RelativeToolTip": "LibraryApp\\Data\\LibraryContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T08:09:40.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\models\\Author.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\models\\Author.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\models\\Author.cs",
+              "RelativeToolTip": "LibraryApp\\models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T08:08:27.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\models\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\models\\Book.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\models\\Book.cs",
+              "RelativeToolTip": "LibraryApp\\models\\Book.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T08:08:02.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\models\\Genre.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\models\\Genre.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\models\\Genre.cs",
+              "RelativeToolTip": "LibraryApp\\models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T08:08:53.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GenreWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\GenreWindow.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\GenreWindow.xaml",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\GenreWindow.xaml",
+              "RelativeToolTip": "LibraryApp\\GenreWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T08:42:56.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\App.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\App.xaml",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\App.xaml",
+              "RelativeToolTip": "LibraryApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-09T14:33:50.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthorWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\AuthorWindow.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\AuthorWindow.xaml",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\AuthorWindow.xaml",
+              "RelativeToolTip": "LibraryApp\\AuthorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T08:40:16.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\BookWindow.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\BookWindow.xaml",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\BookWindow.xaml",
+              "RelativeToolTip": "LibraryApp\\BookWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T08:36:41.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditGenreWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\EditGenreWindow.xaml",
+              "RelativeDocumentMoniker": "LibraryApp\\EditGenreWindow.xaml",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\EditGenreWindow.xaml",
+              "RelativeToolTip": "LibraryApp\\EditGenreWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T18:42:46.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BookWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\BookWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\BookWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\BookWindow.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\BookWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T08:38:57.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GenreWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\GenreWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\GenreWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\GenreWindow.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\GenreWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T08:43:12.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260309154248_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\Migrations\\20260309154248_InitialCreate.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Migrations\\20260309154248_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\Migrations\\20260309154248_InitialCreate.cs",
+              "RelativeToolTip": "LibraryApp\\Migrations\\20260309154248_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:42:48.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\AuthorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\AuthorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\AuthorWindow.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\AuthorWindow.xaml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T08:40:25.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EditGenreWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\EditGenreWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\EditGenreWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\EditGenreWindow.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\EditGenreWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:42:50.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EditAuthorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\EditAuthorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\EditAuthorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\EditAuthorWindow.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\EditAuthorWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:39:58.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LibraryApp.csproj",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\LibraryApp.csproj",
+              "RelativeDocumentMoniker": "LibraryApp\\LibraryApp.csproj",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\LibraryApp.csproj",
+              "RelativeToolTip": "LibraryApp\\LibraryApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-09T14:43:27.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\gladk\\Documents\\MIREA\\sem4\\PKS\\kr1\\LibraryApp\\App.xaml.cs",
+              "RelativeToolTip": "LibraryApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T14:35:22.79Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
